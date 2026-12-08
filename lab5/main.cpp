@@ -70,7 +70,7 @@ void task2() {
     int n;
     double x, sum, term, a, result;
     const double PI = 3.14159265358979323846;
-
+    cout << "Введіть x та n: ";
     cin >> x >> n;
 
     if (x < 0 || n < 0) {
